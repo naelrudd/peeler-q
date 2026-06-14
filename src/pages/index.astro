@@ -1,0 +1,125 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+---
+
+<Layout title="Beranda">
+  <Header />
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-br from-emerald-700 via-emerald-600 to-teal-500 text-white">
+    <div class="max-w-6xl mx-auto px-4 py-24 md:py-32 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <p class="text-emerald-200 font-semibold text-sm uppercase tracking-wider mb-3">
+          Teknologi Tepat Guna untuk UMKM
+        </p>
+        <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-6">
+          PEELER-Q
+          <span class="block text-emerald-200 mt-1">Quail Egg Peeler</span>
+        </h1>
+        <p class="text-lg text-emerald-50/90 leading-relaxed mb-8">
+          Alat pengupas telur puyuh semi-mekanis yang dirancang untuk meningkatkan
+          efisiensi produksi UMKM. Hemat waktu, kurangi kerusakan, tingkatkan kapasitas.
+        </p>
+        <div class="flex gap-4">
+          <a
+            href="/product"
+            class="inline-block bg-white text-emerald-700 font-semibold px-6 py-3 rounded-lg hover:bg-emerald-50 transition-colors"
+          >
+            Lihat Produk
+          </a>
+          <a
+            href="/about"
+            class="inline-block border-2 border-white/40 text-white font-semibold px-6 py-3 rounded-lg hover:border-white transition-colors"
+          >
+            Tentang Kami
+          </a>
+        </div>
+      </div>
+      <div class="hidden md:flex justify-center">
+        <div class="w-64 h-64 bg-emerald-500/30 rounded-full flex items-center justify-center">
+          <span class="text-8xl font-black text-white/40">P</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Masalah & Solusi -->
+  <section class="py-20 bg-gray-50">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-4">Masalah & Solusi</h2>
+      <p class="text-gray-500 text-center mb-12 max-w-2xl mx-auto">
+        Banyak UMKM pengolahan telur puyuh masih mengupas secara manual —
+        lambat, melelahkan, dan hasil tidak konsisten. PEELER-Q hadir sebagai solusi.
+      </p>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-white rounded-xl p-8 border border-gray-200">
+          <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mb-4">
+            <span class="text-2xl">&#10060;</span>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Pengupasan Manual</h3>
+          <ul class="space-y-2 text-gray-600 text-sm">
+            <li>&rarr; 4–6 jam per 1.000 butir telur</li>
+            <li>&rarr; Kerusakan telur 20–30% akibat tekanan tidak konsisten</li>
+            <li>&rarr; Kelelahan fisik tenaga kerja</li>
+            <li>&rarr; Kapasitas produksi stagnan</li>
+          </ul>
+        </div>
+        <div class="bg-white rounded-xl p-8 border border-emerald-200">
+          <div class="w-12 h-12 bg-emerald-100 rounded-lg flex items-center justify-center mb-4">
+            <span class="text-2xl">&#10004;&#65039;</span>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Solusi PEELER-Q</h3>
+          <ul class="space-y-2 text-gray-600 text-sm">
+            <li>&rarr; Waktu kupas turun jadi 1–2 jam per 1.000 butir</li>
+            <li>&rarr; Gesekan terkontrol — hasil seragam, minim pecah</li>
+            <li>&rarr; Sistem 2 silinder putar bertenaga dinamo listrik</li>
+            <li>&rarr; Desain ergonomis, mudah dioperasikan UMKM rumah tangga</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Angka -->
+  <section class="py-20 bg-emerald-700 text-white">
+    <div class="max-w-6xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+      <div>
+        <p class="text-4xl font-bold">>50%</p>
+        <p class="text-emerald-200 text-sm mt-2">Efisiensi Waktu</p>
+      </div>
+      <div>
+        <p class="text-4xl font-bold">1–2 jam</p>
+        <p class="text-emerald-200 text-sm mt-2">Per 1.000 Butir</p>
+      </div>
+      <div>
+        <p class="text-4xl font-bold">20–30%</p>
+        <p class="text-emerald-200 text-sm mt-2">Turun Tingkat Pecah</p>
+      </div>
+      <div>
+        <p class="text-4xl font-bold">500–1.000</p>
+        <p class="text-emerald-200 text-sm mt-2">Butir/Hari Kapasitas</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Preview Produk -->
+  <section class="py-20">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-4">Produk Kami</h2>
+      <p class="text-gray-500 mb-8 max-w-2xl mx-auto">
+        PEELER-Q adalah mesin pengupas telur puyuh semi-mekanis dengan sistem dua silinder
+        berputar yang menghasilkan gesekan terkontrol untuk mengupas kulit telur secara merata.
+      </p>
+      <a
+        href="/product"
+        class="inline-block bg-emerald-600 text-white font-semibold px-6 py-3 rounded-lg hover:bg-emerald-700 transition-colors"
+      >
+        Detail Produk &rarr;
+      </a>
+    </div>
+  </section>
+
+  <Footer />
+</Layout>

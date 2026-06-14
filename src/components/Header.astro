@@ -1,0 +1,37 @@
+---
+// Header — navigasi utama
+const currentPath = Astro.url.pathname;
+const nav = [
+  { href: "/", label: "Beranda" },
+  { href: "/about", label: "Tentang" },
+  { href: "/product", label: "Produk" },
+  { href: "/team", label: "Tim" },
+  { href: "/contact", label: "Kontak" },
+];
+---
+
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-gray-100">
+  <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="/" class="flex items-center gap-2 font-bold text-xl tracking-tight">
+      <span class="w-8 h-8 bg-emerald-600 rounded-lg flex items-center justify-center text-white text-sm">P</span>
+      PEELER-Q
+    </a>
+    <ul class="flex gap-6">
+      {nav.map((item) => (
+        <li>
+          <a
+            href={item.href}
+            class="text-sm font-medium transition-colors hover:text-emerald-600"
+            class:list={[
+              currentPath === item.href || (item.href !== "/" && currentPath.startsWith(item.href))
+                ? "text-emerald-600"
+                : "text-gray-600",
+            ]}
+          >
+            {item.label}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+</header>

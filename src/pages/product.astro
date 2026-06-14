@@ -1,0 +1,135 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+---
+
+<Layout title="Produk">
+  <Header />
+
+  <section class="bg-gradient-to-br from-emerald-700 to-teal-600 text-white py-20">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <h1 class="text-4xl font-bold mb-4">Produk PEELER-Q</h1>
+      <p class="text-emerald-100 max-w-2xl mx-auto">
+        Alat pengupas telur puyuh semi-mekanis — teknologi tepat guna untuk UMKM.
+      </p>
+    </div>
+  </section>
+
+  <!-- Gambar Produk (placeholder) -->
+  <section class="py-16 bg-gray-50">
+    <div class="max-w-4xl mx-auto px-4">
+      <div class="bg-white rounded-2xl border border-gray-200 p-12 flex items-center justify-center">
+        <div class="text-center">
+          <div class="w-48 h-48 bg-gradient-to-br from-emerald-200 to-teal-200 rounded-2xl mx-auto mb-4 flex items-center justify-center">
+            <span class="text-6xl font-black text-emerald-600/40">3D</span>
+          </div>
+          <p class="text-sm text-gray-400">Ilustrasi desain 3D PEELER-Q (menyusul)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spesifikasi -->
+  <section class="py-20">
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="text-2xl font-bold mb-8 text-center">Spesifikasi Teknis</h2>
+      <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
+        <table class="w-full text-sm">
+          <tbody class="divide-y divide-gray-100">
+            <tr class="bg-gray-50">
+              <td class="px-6 py-4 font-semibold text-gray-700 w-1/3">Nama Alat</td>
+              <td class="px-6 py-4 text-gray-600">PEELER-Q (Quail Egg Peeler)</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 font-semibold text-gray-700">Tipe</td>
+              <td class="px-6 py-4 text-gray-600">Semi-mekanis — sistem dua silinder berputar</td>
+            </tr>
+            <tr class="bg-gray-50">
+              <td class="px-6 py-4 font-semibold text-gray-700">Penggerak</td>
+              <td class="px-6 py-4 text-gray-600">Dinamo listrik 1 HP</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 font-semibold text-gray-700">Material Silinder</td>
+              <td class="px-6 py-4 text-gray-600">Abrasive roller — permukaan kasar</td>
+            </tr>
+            <tr class="bg-gray-50">
+              <td class="px-6 py-4 font-semibold text-gray-700">Rangka</td>
+              <td class="px-6 py-4 text-gray-600">Frame machine (besi/hollow)</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 font-semibold text-gray-700">Wadah Penampung</td>
+              <td class="px-6 py-4 text-gray-600">Di bawah silinder — untuk tampung kulit</td>
+            </tr>
+            <tr class="bg-gray-50">
+              <td class="px-6 py-4 font-semibold text-gray-700">Kapasitas</td>
+              <td class="px-6 py-4 text-gray-600">500–1.000 butir/hari</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 font-semibold text-gray-700">Waktu Produksi</td>
+              <td class="px-6 py-4 text-gray-600">1–2 jam per 1.000 butir (sebelumnya 4–6 jam manual)</td>
+            </tr>
+            <tr class="bg-gray-50">
+              <td class="px-6 py-4 font-semibold text-gray-700">Dimensi</td>
+              <td class="px-6 py-4 text-gray-600">Sesuai desain — ergonomis untuk skala rumah tangga</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cara Kerja -->
+  <section class="py-20 bg-gray-50">
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="text-2xl font-bold mb-8 text-center">Cara Kerja</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-xl p-6 text-center">
+          <div class="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <span class="text-emerald-700 font-bold">1</span>
+          </div>
+          <h3 class="font-bold mb-2">Nyalakan Dinamo</h3>
+          <p class="text-sm text-gray-500">Dinamo listrik memutar silinder utama dengan kecepatan konstan.</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 text-center">
+          <div class="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <span class="text-emerald-700 font-bold">2</span>
+          </div>
+          <h3 class="font-bold mb-2">Masukkan Telur</h3>
+          <p class="text-sm text-gray-500">Telur puyuh rebus dimasukkan di antara dua silinder yang berputar.</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 text-center">
+          <div class="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <span class="text-emerald-700 font-bold">3</span>
+          </div>
+          <h3 class="font-bold mb-2">Kulit Terkelupas</h3>
+          <p class="text-sm text-gray-500">Gesekan terkontrol mengupas kulit. Kulit turun ke wadah, telur siap pakai.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Komponen Alat -->
+  <section class="py-20">
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="text-2xl font-bold mb-8 text-center">Komponen Utama</h2>
+      <div class="grid md:grid-cols-2 gap-4">
+        {[
+          { nama: "Dinamo Listrik 1 HP", desk: "Motor penggerak utama yang memutar silinder" },
+          { nama: "Abrasive Roller (2)", desk: "Silinder berpermukaan kasar untuk mengupas kulit" },
+          { nama: "Nozzle", desk: "Sistem pengairan/pembersih saat proses pengupasan" },
+          { nama: "Frame Machine", desk: "Rangka penopang seluruh komponen alat" },
+          { nama: "Controller", desk: "Panel kontrol untuk mengatur operasi alat" },
+          { nama: "Brush / Abrasive Plate", desk: "Komponen tambahan untuk hasil kupasan optimal" },
+        ].map((c) => (
+          <div class="bg-white rounded-xl p-5 border border-gray-200">
+            <h3 class="font-bold text-emerald-700 mb-1">{c.nama}</h3>
+            <p class="text-sm text-gray-500">{c.desk}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <Footer />
+</Layout>

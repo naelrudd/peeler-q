@@ -1,0 +1,110 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+---
+
+<Layout title="Tentang">
+  <Header />
+
+  <section class="bg-gradient-to-br from-emerald-700 to-teal-600 text-white py-20">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <h1 class="text-4xl font-bold mb-4">Tentang PEELER-Q</h1>
+      <p class="text-emerald-100 max-w-2xl mx-auto">
+        Latar belakang, tujuan, dan dampak dari program pengabdian masyarakat ini.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-20">
+    <div class="max-w-4xl mx-auto px-4 space-y-16">
+      <!-- Latar Belakang -->
+      <div>
+        <h2 class="text-2xl font-bold mb-4">Latar Belakang</h2>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          Sektor UMKM memegang peranan penting dalam perekonomian lokal, khususnya
+          di bidang pangan olahan. Salah satunya adalah UMKM "Pengupas Telur Puyuh"
+          milik Ibu Natal Liyati di Kelurahan Jatimulyo, Kecamatan Lowokwaru, Kota Malang
+          — usaha rumahan yang memproduksi telur puyuh kupas rebus dengan kapasitas
+          500–1.000 butir per hari dan omzet sekitar Rp1.000.000/bulan.
+        </p>
+        <p class="text-gray-600 leading-relaxed">
+          Meski permintaan pasar terus meningkat, proses produksi masih sepenuhnya manual.
+          Pengupasan 1.000 butir telur membutuhkan waktu 4–6 jam oleh 2–3 orang tenaga kerja,
+          dengan tingkat kerusakan telur mencapai 20–30% akibat tekanan tangan yang tidak konsisten.
+          Kondisi ini membatasi kapasitas produksi dan pendapatan mitra.
+        </p>
+      </div>
+
+      <!-- Solusi -->
+      <div>
+        <h2 class="text-2xl font-bold mb-4">Solusi yang Ditawarkan</h2>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          Tim pengusul merancang <strong>PEELER-Q (Quail Egg Peeler)</strong> —
+          alat pengupas telur puyuh semi-mekanis dengan sistem dua silinder berputar.
+          Satu silinder terhubung langsung dengan dinamo listrik sebagai penggerak utama,
+          sementara silinder lainnya bergerak bebas mengikuti putaran. Gesekan terkontrol
+          dari permukaan silinder yang kasar mengupas kulit telur secara merata tanpa
+          merusak bagian dalam.
+        </p>
+        <p class="text-gray-600 leading-relaxed">
+          Alat ini dirancang sederhana, ergonomis, dan terjangkau agar dapat dioperasikan
+          langsung oleh pelaku UMKM skala rumah tangga. Selain alat, tim juga memberikan
+          pendampingan manajemen usaha termasuk pencatatan produksi digital.
+        </p>
+      </div>
+
+      <!-- Tujuan -->
+      <div>
+        <h2 class="text-2xl font-bold mb-4">Tujuan Program</h2>
+        <ul class="space-y-3 text-gray-600">
+          <li class="flex gap-3">
+            <span class="text-emerald-600 font-bold shrink-0">1.</span>
+            <span>Meningkatkan efisiensi waktu produksi pengupasan telur puyuh minimal 50%</span>
+          </li>
+          <li class="flex gap-3">
+            <span class="text-emerald-600 font-bold shrink-0">2.</span>
+            <span>Mengurangi tingkat kerusakan telur akibat proses manual</span>
+          </li>
+          <li class="flex gap-3">
+            <span class="text-emerald-600 font-bold shrink-0">3.</span>
+            <span>Mengurangi beban kerja fisik tenaga kerja UMKM</span>
+          </li>
+          <li class="flex gap-3">
+            <span class="text-emerald-600 font-bold shrink-0">4.</span>
+            <span>Memperkuat manajemen usaha melalui pencatatan produksi terstruktur</span>
+          </li>
+          <li class="flex gap-3">
+            <span class="text-emerald-600 font-bold shrink-0">5.</span>
+            <span>Mendukung pencapaian SDGs (poin 2, 8, 9, 12)</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Dampak -->
+      <div>
+        <h2 class="text-2xl font-bold mb-4">Dampak yang Diharapkan</h2>
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="bg-emerald-50 rounded-xl p-6">
+            <p class="font-bold text-emerald-800 mb-2">Jangka Pendek</p>
+            <ul class="text-sm text-gray-600 space-y-1">
+              <li>&rarr; 1 unit PEELER-Q siap operasi</li>
+              <li>&rarr; Waktu kupas 1–2 jam/1.000 butir</li>
+              <li>&rarr; Kerusakan telur menurun signifikan</li>
+            </ul>
+          </div>
+          <div class="bg-emerald-50 rounded-xl p-6">
+            <p class="font-bold text-emerald-800 mb-2">Jangka Panjang</p>
+            <ul class="text-sm text-gray-600 space-y-1">
+              <li>&rarr; Kapasitas produksi meningkat</li>
+              <li>&rarr; Pendapatan mitra bertumbuh</li>
+              <li>&rarr; Adopsi teknologi tepat guna berkelanjutan</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <Footer />
+</Layout>

@@ -1,0 +1,90 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+---
+
+<Layout title="Kontak">
+  <Header />
+
+  <section class="bg-gradient-to-br from-emerald-700 to-teal-600 text-white py-20">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <h1 class="text-4xl font-bold mb-4">Kontak</h1>
+      <p class="text-emerald-100 max-w-2xl mx-auto">
+        Hubungi kami untuk informasi lebih lanjut tentang PEELER-Q.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-20">
+    <div class="max-w-4xl mx-auto px-4 grid md:grid-cols-2 gap-12">
+      <!-- Info Kontak -->
+      <div>
+        <h2 class="text-2xl font-bold mb-6">Informasi Kontak</h2>
+        <div class="space-y-6">
+          <div class="flex gap-4">
+            <div class="w-12 h-12 bg-emerald-100 rounded-lg flex items-center justify-center shrink-0">
+              <span class="text-emerald-700 font-bold">@</span>
+            </div>
+            <div>
+              <p class="font-semibold">Email</p>
+              <p class="text-sm text-gray-500">harits.ar.ft@um.ac.id</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-12 h-12 bg-emerald-100 rounded-lg flex items-center justify-center shrink-0">
+              <span class="text-emerald-700 font-bold">&#x1F4CD;</span>
+            </div>
+            <div>
+              <p class="font-semibold">Alamat</p>
+              <p class="text-sm text-gray-500">
+                Fakultas Teknik, Universitas Negeri Malang<br />
+                Jl. Semarang No. 5, Malang, Jawa Timur
+              </p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-12 h-12 bg-emerald-100 rounded-lg flex items-center justify-center shrink-0">
+              <span class="text-emerald-700 font-bold">&#x1F4DE;</span>
+            </div>
+            <div>
+              <p class="font-semibold">Telepon</p>
+              <p class="text-sm text-gray-500">081313759811 (Harits Ar Rosyid)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lokasi Mitra -->
+      <div>
+        <h2 class="text-2xl font-bold mb-6">Lokasi Mitra</h2>
+        <div class="bg-gray-50 rounded-xl p-6 border border-gray-200">
+          <p class="font-semibold mb-2">UMKM Pengupas Telur Puyuh</p>
+          <p class="text-sm text-gray-500 mb-4">
+            Jl. Kenanga Indah 1C No. 57, RT 06 RW 06<br />
+            Kelurahan Jatimulyo, Kecamatan Lowokwaru<br />
+            Kota Malang, Jawa Timur
+          </p>
+          <div class="bg-gray-200 rounded-lg h-48 flex items-center justify-center text-gray-400 text-sm">
+            Peta lokasi (menyusul)
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lokasi UM -->
+  <section class="py-20 bg-gray-50">
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="text-2xl font-bold mb-6 text-center">Lokasi Universitas Negeri Malang</h2>
+      <div class="bg-white rounded-xl p-6 border border-gray-200 text-center">
+        <p class="text-gray-600 text-sm">
+          Fakultas Teknik, Universitas Negeri Malang<br />
+          Jl. Semarang No. 5, Malang 65145
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <Footer />
+</Layout>
