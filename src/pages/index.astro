@@ -2,122 +2,127 @@
 import Layout from "../layouts/Layout.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import FloatingWA from "../components/FloatingWA.astro";
+import MachineHero from "../components/Illustrations/MachineHero.astro";
+
+const stats = [
+  { num: ">50%", label: "Lebih Cepat" },
+  { num: "1-2 jam", label: "Per 1.000 Butir" },
+  { num: "20-30%", label: "Turun Kerusakan" },
+  { num: "500-1000", label: "Butir / Hari" },
+];
+
+const benefits = [
+  "Waktu kupas turun dari 4-6 jam jadi 1-2 jam per 1.000 butir",
+  "Hasil seragam — gesekan terkontrol, telur minim pecah",
+  "Sistem 2 silinder putar bertenaga dinamo listrik 1 HP",
+  "Desain ergonomis, mudah dioperasikan UMKM rumah tangga",
+];
 ---
 
 <Layout title="Beranda">
   <Header />
+  <FloatingWA />
 
   <!-- Hero -->
-  <section class="bg-gradient-to-br from-emerald-700 via-emerald-600 to-teal-500 text-white">
-    <div class="max-w-6xl mx-auto px-4 py-24 md:py-32 grid md:grid-cols-2 gap-12 items-center">
+  <section class="relative overflow-hidden bg-gradient-to-br from-brand-deep via-brand to-brand-light text-white">
+    <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 80% 20%, white 1px, transparent 1px); background-size: 24px 24px;"></div>
+    <div class="container-x relative py-20 md:py-28 grid md:grid-cols-2 gap-12 items-center">
       <div>
-        <p class="text-emerald-200 font-semibold text-sm uppercase tracking-wider mb-3">
-          Teknologi Tepat Guna untuk UMKM
-        </p>
-        <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-6">
+        <p class="eyebrow text-brand-pale mb-4">Teknologi Tepat Guna untuk UMKM</p>
+        <h1 class="text-4xl md:text-5xl font-black leading-tight mb-6 text-white">
           PEELER-Q
-          <span class="block text-emerald-200 mt-1">Quail Egg Peeler</span>
+          <span class="block text-accent mt-1">Quail Egg Peeler</span>
         </h1>
-        <p class="text-lg text-emerald-50/90 leading-relaxed mb-8">
-          Alat pengupas telur puyuh semi-mekanis yang dirancang untuk meningkatkan
-          efisiensi produksi UMKM. Hemat waktu, kurangi kerusakan, tingkatkan kapasitas.
+        <p class="text-lg text-white/90 leading-relaxed mb-8 max-w-md">
+          Alat pengupas telur puyuh semi-mekanis. Hemat waktu, kurangi kerusakan, tingkatkan kapasitas produksi.
         </p>
-        <div class="flex gap-4">
-          <a
-            href="/product"
-            class="inline-block bg-white text-emerald-700 font-semibold px-6 py-3 rounded-lg hover:bg-emerald-50 transition-colors"
-          >
-            Lihat Produk
-          </a>
-          <a
-            href="/about"
-            class="inline-block border-2 border-white/40 text-white font-semibold px-6 py-3 rounded-lg hover:border-white transition-colors"
-          >
-            Tentang Kami
-          </a>
+        <div class="flex flex-wrap gap-4">
+          <a href="/product" class="btn-accent">Lihat Produk</a>
+          <a href="/about" class="btn-outline border-white/40 text-white hover:bg-white hover:text-brand">Tentang Kami</a>
         </div>
       </div>
-      <div class="hidden md:flex justify-center">
-        <div class="w-64 h-64 bg-emerald-500/30 rounded-full flex items-center justify-center">
-          <span class="text-8xl font-black text-white/40">P</span>
-        </div>
+      <div class="relative">
+        <MachineHero />
       </div>
     </div>
   </section>
 
   <!-- Masalah & Solusi -->
-  <section class="py-20 bg-gray-50">
-    <div class="max-w-6xl mx-auto px-4">
-      <h2 class="text-3xl font-bold text-center mb-4">Masalah & Solusi</h2>
-      <p class="text-gray-500 text-center mb-12 max-w-2xl mx-auto">
-        Banyak UMKM pengolahan telur puyuh masih mengupas secara manual —
-        lambat, melelahkan, dan hasil tidak konsisten. PEELER-Q hadir sebagai solusi.
-      </p>
-      <div class="grid md:grid-cols-2 gap-8">
-        <div class="bg-white rounded-xl p-8 border border-gray-200">
-          <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mb-4">
-            <span class="text-2xl">&#10060;</span>
+  <section class="section-pad bg-paper">
+    <div class="container-x">
+      <div class="text-center mb-14 max-w-2xl mx-auto">
+        <p class="eyebrow mb-3">Masalah & Solusi</p>
+        <h2 class="text-3xl md:text-4xl mb-4">Dari Manual ke Semi-Mekanis</h2>
+        <p class="text-mute">
+          UMKM pengupas telur puyuh masih mengandalkan tangan — lambat, melelahkan, hasil tidak konsisten.
+          PEELER-Q mengubahnya.
+        </p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+        <div class="card border-red-100">
+          <div class="w-12 h-12 bg-red-50 rounded-xl flex items-center justify-center mb-4">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
           </div>
-          <h3 class="text-xl font-bold mb-3">Pengupasan Manual</h3>
-          <ul class="space-y-2 text-gray-600 text-sm">
-            <li>&rarr; 4–6 jam per 1.000 butir telur</li>
-            <li>&rarr; Kerusakan telur 20–30% akibat tekanan tidak konsisten</li>
-            <li>&rarr; Kelelahan fisik tenaga kerja</li>
-            <li>&rarr; Kapasitas produksi stagnan</li>
+          <h3 class="text-xl mb-3">Pengupasan Manual</h3>
+          <ul class="space-y-2 text-mute text-sm">
+            <li class="flex gap-2"><span class="text-red-400">→</span> 4-6 jam per 1.000 butir</li>
+            <li class="flex gap-2"><span class="text-red-400">→</span> Kerusakan 20-30% akibat tekanan tidak konsisten</li>
+            <li class="flex gap-2"><span class="text-red-400">→</span> Kelelahan fisik tenaga kerja</li>
+            <li class="flex gap-2"><span class="text-red-400">→</span> Kapasitas produksi stagnan</li>
           </ul>
         </div>
-        <div class="bg-white rounded-xl p-8 border border-emerald-200">
-          <div class="w-12 h-12 bg-emerald-100 rounded-lg flex items-center justify-center mb-4">
-            <span class="text-2xl">&#10004;&#65039;</span>
+        <div class="card border-brand-pale">
+          <div class="w-12 h-12 bg-brand-pale rounded-xl flex items-center justify-center mb-4">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
           </div>
-          <h3 class="text-xl font-bold mb-3">Solusi PEELER-Q</h3>
-          <ul class="space-y-2 text-gray-600 text-sm">
-            <li>&rarr; Waktu kupas turun jadi 1–2 jam per 1.000 butir</li>
-            <li>&rarr; Gesekan terkontrol — hasil seragam, minim pecah</li>
-            <li>&rarr; Sistem 2 silinder putar bertenaga dinamo listrik</li>
-            <li>&rarr; Desain ergonomis, mudah dioperasikan UMKM rumah tangga</li>
+          <h3 class="text-xl mb-3">Solusi PEELER-Q</h3>
+          <ul class="space-y-2 text-mute text-sm">
+            <li class="flex gap-2"><span class="text-brand">→</span> Waktu turun jadi 1-2 jam per 1.000 butir</li>
+            <li class="flex gap-2"><span class="text-brand">→</span> Gesekan terkontrol — hasil seragam</li>
+            <li class="flex gap-2"><span class="text-brand">→</span> Sistem 2 silinder bertenaga dinamo</li>
+            <li class="flex gap-2"><span class="text-brand">→</span> Ergonomis untuk UMKM rumah tangga</li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Angka -->
-  <section class="py-20 bg-emerald-700 text-white">
-    <div class="max-w-6xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-      <div>
-        <p class="text-4xl font-bold">>50%</p>
-        <p class="text-emerald-200 text-sm mt-2">Efisiensi Waktu</p>
-      </div>
-      <div>
-        <p class="text-4xl font-bold">1–2 jam</p>
-        <p class="text-emerald-200 text-sm mt-2">Per 1.000 Butir</p>
-      </div>
-      <div>
-        <p class="text-4xl font-bold">20–30%</p>
-        <p class="text-emerald-200 text-sm mt-2">Turun Tingkat Pecah</p>
-      </div>
-      <div>
-        <p class="text-4xl font-bold">500–1.000</p>
-        <p class="text-emerald-200 text-sm mt-2">Butir/Hari Kapasitas</p>
-      </div>
+  <!-- Stats -->
+  <section class="bg-brand-deep text-white">
+    <div class="container-x py-16 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+      {stats.map((s) => (
+        <div>
+          <p class="stat-number">{s.num}</p>
+          <p class="text-brand-pale text-sm mt-2">{s.label}</p>
+        </div>
+      ))}
     </div>
   </section>
 
-  <!-- Preview Produk -->
-  <section class="py-20">
-    <div class="max-w-6xl mx-auto px-4 text-center">
-      <h2 class="text-3xl font-bold mb-4">Produk Kami</h2>
-      <p class="text-gray-500 mb-8 max-w-2xl mx-auto">
-        PEELER-Q adalah mesin pengupas telur puyuh semi-mekanis dengan sistem dua silinder
-        berputar yang menghasilkan gesekan terkontrol untuk mengupas kulit telur secara merata.
-      </p>
-      <a
-        href="/product"
-        class="inline-block bg-emerald-600 text-white font-semibold px-6 py-3 rounded-lg hover:bg-emerald-700 transition-colors"
-      >
-        Detail Produk &rarr;
-      </a>
+  <!-- Produk Preview -->
+  <section class="section-pad">
+    <div class="container-x grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <p class="eyebrow mb-3">Produk Kami</p>
+        <h2 class="text-3xl md:text-4xl mb-5">Mesin yang Bekerja</h2>
+        <p class="text-mute mb-6 leading-relaxed">
+          PEELER-Q menggunakan dua silinder berputar dengan permukaan kasar yang menghasilkan gesekan terkontrol —
+          mengupas kulit telur secara merata tanpa merusak bagian dalam.
+        </p>
+        <ul class="space-y-3 mb-8">
+          {benefits.map((b) => (
+            <li class="flex gap-3 text-slate-700">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2.5" class="shrink-0 mt-0.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>{b}</span>
+            </li>
+          ))}
+        </ul>
+        <a href="/product" class="btn-primary">Detail Produk</a>
+      </div>
+      <div class="bg-paper rounded-2xl p-8 border border-slate-200">
+        <MachineHero />
+      </div>
     </div>
   </section>
 
