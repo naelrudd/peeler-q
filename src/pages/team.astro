@@ -2,32 +2,13 @@
 import Layout from "../layouts/Layout.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import FloatingWA from "../components/FloatingWA.astro";
 
 const timDosen = [
-  {
-    nama: "Harits Ar Rosyid, S.T., M.T., Ph.D",
-    role: "Ketua Pelaksana",
-    bidang: "Teknologi Game & Sains Data",
-    nidn: "0011088103",
-  },
-  {
-    nama: "Prof. Dr. Nurul Ulfatin, M.Pd",
-    role: "Anggota",
-    bidang: "Manajemen Pendidikan",
-    nidn: "0030036208",
-  },
-  {
-    nama: "Yaumul Rahmi, M.Si",
-    role: "Anggota",
-    bidang: "Sains Terapan",
-    nidn: "0009089009",
-  },
-  {
-    nama: "Andika Bagus N. R. Putra, S.Pd., M.Pd",
-    role: "Anggota",
-    bidang: "Pendidikan Teknik",
-    nidn: "0011089001",
-  },
+  { nama: "Harits Ar Rosyid, S.T., M.T., Ph.D", role: "Ketua Pelaksana", bidang: "Teknologi Game & Sains Data" },
+  { nama: "Prof. Dr. Nurul Ulfatin, M.Pd", role: "Anggota", bidang: "Manajemen Pendidikan" },
+  { nama: "Yaumul Rahmi, M.Si", role: "Anggota", bidang: "Sains Terapan" },
+  { nama: "Andika Bagus N. R. Putra, S.Pd., M.Pd", role: "Anggota", bidang: "Pendidikan Teknik" },
 ];
 
 const timMahasiswa = [
@@ -49,11 +30,13 @@ const timMahasiswa = [
 
 <Layout title="Tim">
   <Header />
+  <FloatingWA />
 
-  <section class="bg-gradient-to-br from-emerald-700 to-teal-600 text-white py-20">
-    <div class="max-w-6xl mx-auto px-4 text-center">
-      <h1 class="text-4xl font-bold mb-4">Tim Pelaksana</h1>
-      <p class="text-emerald-100 max-w-2xl mx-auto">
+  <section class="bg-gradient-to-br from-brand-deep via-brand to-brand-light text-white py-20">
+    <div class="container-x text-center">
+      <p class="eyebrow text-brand-pale mb-3">Tim</p>
+      <h1 class="text-4xl md:text-5xl font-black mb-4 text-white">Tim Pelaksana</h1>
+      <p class="text-white/90 max-w-2xl mx-auto">
         Dosen pembimbing dan mahasiswa Fakultas Teknik Universitas Negeri Malang
         yang terlibat dalam program PEELER-Q.
       </p>
@@ -61,18 +44,21 @@ const timMahasiswa = [
   </section>
 
   <!-- Dosen -->
-  <section class="py-20">
-    <div class="max-w-6xl mx-auto px-4">
-      <h2 class="text-2xl font-bold mb-8 text-center">Dosen Pembimbing</h2>
+  <section class="section-pad">
+    <div class="container-x">
+      <div class="text-center mb-10">
+        <p class="eyebrow mb-3">Pembimbing</p>
+        <h2 class="text-3xl md:text-4xl">Dosen Pembimbing</h2>
+      </div>
       <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
         {timDosen.map((dosen) => (
-          <div class="bg-white rounded-xl border border-gray-200 p-6 text-center">
-            <div class="w-16 h-16 bg-emerald-100 rounded-full mx-auto mb-4 flex items-center justify-center">
-              <span class="text-emerald-700 font-bold text-lg">{dosen.nama.charAt(0)}</span>
+          <div class="card text-center">
+            <div class="w-16 h-16 bg-brand-pale rounded-full mx-auto mb-4 flex items-center justify-center">
+              <span class="text-brand font-bold text-lg">{dosen.nama.charAt(0)}</span>
             </div>
-            <h3 class="font-bold text-sm">{dosen.nama}</h3>
-            <p class="text-emerald-600 text-xs font-semibold mt-1">{dosen.role}</p>
-            <p class="text-gray-400 text-xs mt-1">{dosen.bidang}</p>
+            <h3 class="text-sm">{dosen.nama}</h3>
+            <p class="text-brand text-xs font-semibold mt-1">{dosen.role}</p>
+            <p class="text-mute text-xs mt-1">{dosen.bidang}</p>
           </div>
         ))}
       </div>
@@ -80,21 +66,24 @@ const timMahasiswa = [
   </section>
 
   <!-- Mahasiswa -->
-  <section class="py-20 bg-gray-50">
-    <div class="max-w-6xl mx-auto px-4">
-      <h2 class="text-2xl font-bold mb-8 text-center">Mahasiswa KKN</h2>
-      <p class="text-gray-500 text-center mb-10 max-w-xl mx-auto text-sm">
-        Mahasiswa S1 Teknik Informatika Fakultas Teknik Universitas Negeri Malang
-      </p>
+  <section class="section-pad bg-paper">
+    <div class="container-x">
+      <div class="text-center mb-10">
+        <p class="eyebrow mb-3">Mahasiswa</p>
+        <h2 class="text-3xl md:text-4xl">Mahasiswa KKN</h2>
+        <p class="text-mute text-center mt-2 max-w-xl mx-auto text-sm">
+          Mahasiswa S1 Teknik Informatika Fakultas Teknik Universitas Negeri Malang
+        </p>
+      </div>
       <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
         {timMahasiswa.map((mhs) => (
-          <div class="bg-white rounded-lg border border-gray-200 p-4 flex items-center gap-4">
-            <div class="w-10 h-10 bg-emerald-100 rounded-full flex items-center justify-center shrink-0">
-              <span class="text-emerald-700 font-bold text-sm">{mhs.nama.charAt(0)}</span>
+          <div class="bg-white rounded-lg border border-slate-200 p-4 flex items-center gap-4">
+            <div class="w-10 h-10 bg-brand-pale rounded-full flex items-center justify-center shrink-0">
+              <span class="text-brand font-bold text-sm">{mhs.nama.charAt(0)}</span>
             </div>
             <div>
               <p class="font-semibold text-sm">{mhs.nama}</p>
-              <p class="text-gray-400 text-xs">{mhs.nim}</p>
+              <p class="text-mute text-xs">{mhs.nim}</p>
             </div>
           </div>
         ))}
@@ -103,16 +92,17 @@ const timMahasiswa = [
   </section>
 
   <!-- Mitra -->
-  <section class="py-20">
-    <div class="max-w-4xl mx-auto px-4 text-center">
-      <h2 class="text-2xl font-bold mb-4">Mitra UMKM</h2>
-      <div class="bg-white rounded-xl border border-gray-200 p-8 max-w-lg mx-auto">
-        <div class="w-16 h-16 bg-amber-100 rounded-full mx-auto mb-4 flex items-center justify-center">
-          <span class="text-2xl">&#x1F426;</span>
+  <section class="section-pad">
+    <div class="container-x max-w-4xl text-center">
+      <p class="eyebrow mb-3">Mitra</p>
+      <h2 class="text-3xl md:text-4xl mb-6">Mitra UMKM</h2>
+      <div class="card max-w-lg mx-auto">
+        <div class="w-16 h-16 bg-accent/15 rounded-full mx-auto mb-4 flex items-center justify-center">
+          <span class="text-2xl">🥚</span>
         </div>
-        <h3 class="font-bold">Pengupas Telur Puyuh</h3>
-        <p class="text-gray-500 text-sm mt-1">Pemilik: Ibu Natal Liyati</p>
-        <p class="text-gray-400 text-xs mt-2">
+        <h3 class="mb-1">Pengupas Telur Puyuh</h3>
+        <p class="text-mute text-sm">Pemilik: Ibu Natal Liyati</p>
+        <p class="text-mute text-xs mt-2">
           Jl. Kenanga Indah 1C No. 57, Jatimulyo, Lowokwaru, Kota Malang
         </p>
       </div>

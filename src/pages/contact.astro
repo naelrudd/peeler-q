@@ -2,54 +2,66 @@
 import Layout from "../layouts/Layout.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import FloatingWA from "../components/FloatingWA.astro";
+
+const waLink = "https://wa.me/6281313759811?text=Halo%20saya%20tertarik%20dengan%20PEELER-Q";
 ---
 
 <Layout title="Kontak">
   <Header />
+  <FloatingWA />
 
-  <section class="bg-gradient-to-br from-emerald-700 to-teal-600 text-white py-20">
-    <div class="max-w-6xl mx-auto px-4 text-center">
-      <h1 class="text-4xl font-bold mb-4">Kontak</h1>
-      <p class="text-emerald-100 max-w-2xl mx-auto">
+  <section class="bg-gradient-to-br from-brand-deep via-brand to-brand-light text-white py-20">
+    <div class="container-x text-center">
+      <p class="eyebrow text-brand-pale mb-3">Kontak</p>
+      <h1 class="text-4xl md:text-5xl font-black mb-4 text-white">Kontak</h1>
+      <p class="text-white/90 max-w-2xl mx-auto">
         Hubungi kami untuk informasi lebih lanjut tentang PEELER-Q.
       </p>
     </div>
   </section>
 
-  <section class="py-20">
-    <div class="max-w-4xl mx-auto px-4 grid md:grid-cols-2 gap-12">
+  <section class="section-pad">
+    <div class="container-x max-w-4xl grid md:grid-cols-2 gap-12">
       <!-- Info Kontak -->
       <div>
-        <h2 class="text-2xl font-bold mb-6">Informasi Kontak</h2>
-        <div class="space-y-6">
-          <div class="flex gap-4">
-            <div class="w-12 h-12 bg-emerald-100 rounded-lg flex items-center justify-center shrink-0">
-              <span class="text-emerald-700 font-bold">@</span>
+        <p class="eyebrow mb-3">Informasi</p>
+        <h2 class="text-2xl md:text-3xl mb-6">Informasi Kontak</h2>
+        <div class="space-y-4">
+          <a href="mailto:harits.ar.ft@um.ac.id" class="flex items-center gap-4 p-4 bg-paper rounded-xl border border-slate-200 hover:border-brand transition-colors">
+            <div class="w-12 h-12 bg-brand-pale rounded-lg flex items-center justify-center shrink-0">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
             </div>
             <div>
-              <p class="font-semibold">Email</p>
-              <p class="text-sm text-gray-500">harits.ar.ft@um.ac.id</p>
+              <p class="font-semibold text-sm">Email</p>
+              <p class="text-mute text-sm">harits.ar.ft@um.ac.id</p>
+            </div>
+          </a>
+          <a href={waLink} target="_blank" rel="noopener" class="flex items-center gap-4 p-4 bg-paper rounded-xl border border-slate-200 hover:border-[#25D366] transition-colors">
+            <div class="w-12 h-12 bg-[#25D366]/10 rounded-lg flex items-center justify-center shrink-0">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="#25D366"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.38 5.07L2 22l5.07-1.38C8.55 21.5 10.23 22 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+            </div>
+            <div>
+              <p class="font-semibold text-sm">WhatsApp</p>
+              <p class="text-mute text-sm">0813-1375-9811 (Harits Ar Rosyid)</p>
+            </div>
+          </a>
+          <div class="flex items-center gap-4 p-4 bg-paper rounded-xl border border-slate-200">
+            <div class="w-12 h-12 bg-brand-pale rounded-lg flex items-center justify-center shrink-0">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <p class="font-semibold text-sm">Alamat</p>
+              <p class="text-mute text-sm">Fakultas Teknik, UM<br />Jl. Semarang No. 5, Malang</p>
             </div>
           </div>
-          <div class="flex gap-4">
-            <div class="w-12 h-12 bg-emerald-100 rounded-lg flex items-center justify-center shrink-0">
-              <span class="text-emerald-700 font-bold">&#x1F4CD;</span>
+          <div class="flex items-center gap-4 p-4 bg-paper rounded-xl border border-slate-200">
+            <div class="w-12 h-12 bg-brand-pale rounded-lg flex items-center justify-center shrink-0">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.36 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.34 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
             </div>
             <div>
-              <p class="font-semibold">Alamat</p>
-              <p class="text-sm text-gray-500">
-                Fakultas Teknik, Universitas Negeri Malang<br />
-                Jl. Semarang No. 5, Malang, Jawa Timur
-              </p>
-            </div>
-          </div>
-          <div class="flex gap-4">
-            <div class="w-12 h-12 bg-emerald-100 rounded-lg flex items-center justify-center shrink-0">
-              <span class="text-emerald-700 font-bold">&#x1F4DE;</span>
-            </div>
-            <div>
-              <p class="font-semibold">Telepon</p>
-              <p class="text-sm text-gray-500">081313759811 (Harits Ar Rosyid)</p>
+              <p class="font-semibold text-sm">Telepon</p>
+              <p class="text-mute text-sm">0813-1375-9811</p>
             </div>
           </div>
         </div>
@@ -57,31 +69,42 @@ import Footer from "../components/Footer.astro";
 
       <!-- Lokasi Mitra -->
       <div>
-        <h2 class="text-2xl font-bold mb-6">Lokasi Mitra</h2>
-        <div class="bg-gray-50 rounded-xl p-6 border border-gray-200">
+        <p class="eyebrow mb-3">Lokasi</p>
+        <h2 class="text-2xl md:text-3xl mb-6">Lokasi Mitra</h2>
+        <div class="bg-paper rounded-xl p-6 border border-slate-200">
           <p class="font-semibold mb-2">UMKM Pengupas Telur Puyuh</p>
-          <p class="text-sm text-gray-500 mb-4">
+          <p class="text-mute text-sm mb-4">
             Jl. Kenanga Indah 1C No. 57, RT 06 RW 06<br />
             Kelurahan Jatimulyo, Kecamatan Lowokwaru<br />
             Kota Malang, Jawa Timur
           </p>
-          <div class="bg-gray-200 rounded-lg h-48 flex items-center justify-center text-gray-400 text-sm">
-            Peta lokasi (menyusul)
-          </div>
+          <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=112.5950%2C-7.9660%2C112.6050%2C-7.9560&layer=mapnik&marker=-7.9610%2C112.6000"
+            class="w-full h-48 rounded-lg border-0"
+            loading="lazy"
+          ></iframe>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Lokasi UM -->
-  <section class="py-20 bg-gray-50">
-    <div class="max-w-4xl mx-auto px-4">
-      <h2 class="text-2xl font-bold mb-6 text-center">Lokasi Universitas Negeri Malang</h2>
-      <div class="bg-white rounded-xl p-6 border border-gray-200 text-center">
-        <p class="text-gray-600 text-sm">
+  <section class="section-pad bg-paper">
+    <div class="container-x max-w-4xl">
+      <div class="text-center mb-6">
+        <p class="eyebrow mb-3">Kampus</p>
+        <h2 class="text-2xl md:text-3xl">Universitas Negeri Malang</h2>
+      </div>
+      <div class="bg-white rounded-xl p-6 border border-slate-200">
+        <p class="text-mute text-sm mb-4 text-center">
           Fakultas Teknik, Universitas Negeri Malang<br />
           Jl. Semarang No. 5, Malang 65145
         </p>
+        <iframe
+          src="https://www.openstreetmap.org/export/embed.html?bbox=112.6100%2C-7.9600%2C112.6200%2C-7.9500&layer=mapnik&marker=-7.9550%2C112.6150"
+          class="w-full h-48 rounded-lg border-0"
+          loading="lazy"
+        ></iframe>
       </div>
     </div>
   </section>
