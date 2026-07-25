@@ -8,6 +8,7 @@
 agents.md
 memory/
 AGENTS.md
+.hermes/
 
 # Build
 node_modules/
