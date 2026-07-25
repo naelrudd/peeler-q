@@ -1,6 +1,15 @@
+# Secrets
+.env
+.env.*
+.env.local
+.env.*.local
+
+# AI workspace
+agents.md
+memory/
+AGENTS.md
+
+# Build
 node_modules/
 dist/
 .astro/
-.env
-*.local
-.DS_Store
