@@ -2,131 +2,133 @@
 import Layout from "../layouts/Layout.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import FloatingWA from "../components/FloatingWA.astro";
+import MachineDiagram from "../components/Illustrations/MachineDiagram.astro";
+import ProcessFlow from "../components/Illustrations/ProcessFlow.astro";
+
+const waLink = "https://wa.me/6281313759811?text=Halo%20saya%20tertarik%20dengan%20PEELER-Q";
+
+const specs = [
+  { icon: "M16 18l6-6-6-6", label: "Nama Alat", value: "PEELER-Q (Quail Egg Peeler)" },
+  { icon: "M12 2L2 7l10 5 10-5-10-5z", label: "Tipe", value: "Semi-mekanis, sistem dua silinder" },
+  { icon: "M13 2L3 14h9l-1 8 10-12h-9l1-8z", label: "Penggerak", value: "Dinamo listrik 1 HP" },
+  { icon: "M3 12h18M3 6h18M3 18h18", label: "Material", value: "Abrasive roller (permukaan kasar)" },
+  { icon: "M4 4h16v16H4z", label: "Rangka", value: "Frame besi/hollow" },
+  { icon: "M12 22a7 7 0 007-7c0-2-1-3.9-3-5.5s-3-4-4-7c-1 3-2 5.5-4 7s-3 3.5-3 5.5a7 7 0 007 7z", label: "Kapasitas", value: "500-1.000 butir/hari" },
+  { icon: "M12 6v6l4 2", label: "Waktu Produksi", value: "1-2 jam per 1.000 butir" },
+];
+
+const komponen = [
+  { nama: "Dinamo Listrik 1 HP", desk: "Motor penggerak utama yang memutar silinder", icon: "M13 2L3 14h9l-1 8 10-12h-9l1-8z" },
+  { nama: "Abrasive Roller (2)", desk: "Silinder berpermukaan kasar untuk mengupas kulit", icon: "M3 12h18M3 6h18M3 18h18" },
+  { nama: "Nozzle", desk: "Sistem pengairan/pembersih saat proses pengupasan", icon: "M12 22a7 7 0 007-7c0-2-1-3.9-3-5.5s-3-4-4-7c-1 3-2 5.5-4 7s-3 3.5-3 5.5a7 7 0 007 7z" },
+  { nama: "Frame Machine", desk: "Rangka penopang seluruh komponen alat", icon: "M4 4h16v16H4z" },
+  { nama: "Controller", desk: "Panel kontrol untuk mengatur operasi alat", icon: "M9 3v18M15 3v18M3 9h18M3 15h18" },
+  { nama: "Brush / Abrasive Plate", desk: "Komponen tambahan untuk hasil kupasan optimal", icon: "M3 12h18M3 6h18M3 18h18" },
+];
+
+const steps = [
+  { n: "1", title: "Nyalakan Dinamo", desc: "Dinamo listrik memutar silinder utama dengan kecepatan konstan." },
+  { n: "2", title: "Masukkan Telur", desc: "Telur puyuh rebus dimasukkan di antara dua silinder berputar." },
+  { n: "3", title: "Kulit Terkelupas", desc: "Gesekan terkontrol mengupas kulit. Kulit turun ke wadah, telur siap pakai." },
+];
 ---
 
 <Layout title="Produk">
   <Header />
+  <FloatingWA />
 
-  <section class="bg-gradient-to-br from-emerald-700 to-teal-600 text-white py-20">
-    <div class="max-w-6xl mx-auto px-4 text-center">
-      <h1 class="text-4xl font-bold mb-4">Produk PEELER-Q</h1>
-      <p class="text-emerald-100 max-w-2xl mx-auto">
+  <section class="bg-gradient-to-br from-brand-deep via-brand to-brand-light text-white py-20">
+    <div class="container-x text-center">
+      <p class="eyebrow text-brand-pale mb-3">Produk</p>
+      <h1 class="text-4xl md:text-5xl font-black mb-4 text-white">PEELER-Q</h1>
+      <p class="text-white/90 max-w-2xl mx-auto">
         Alat pengupas telur puyuh semi-mekanis — teknologi tepat guna untuk UMKM.
       </p>
     </div>
   </section>
 
-  <!-- Gambar Produk (placeholder) -->
-  <section class="py-16 bg-gray-50">
-    <div class="max-w-4xl mx-auto px-4">
-      <div class="bg-white rounded-2xl border border-gray-200 p-12 flex items-center justify-center">
-        <div class="text-center">
-          <div class="w-48 h-48 bg-gradient-to-br from-emerald-200 to-teal-200 rounded-2xl mx-auto mb-4 flex items-center justify-center">
-            <span class="text-6xl font-black text-emerald-600/40">3D</span>
-          </div>
-          <p class="text-sm text-gray-400">Ilustrasi desain 3D PEELER-Q (menyusul)</p>
-        </div>
+  <!-- Machine Diagram -->
+  <section class="section-pad bg-paper">
+    <div class="container-x max-w-4xl">
+      <div class="bg-white rounded-2xl border border-slate-200 p-8 md:p-12">
+        <MachineDiagram />
       </div>
     </div>
   </section>
 
-  <!-- Spesifikasi -->
-  <section class="py-20">
-    <div class="max-w-4xl mx-auto px-4">
-      <h2 class="text-2xl font-bold mb-8 text-center">Spesifikasi Teknis</h2>
-      <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
-        <table class="w-full text-sm">
-          <tbody class="divide-y divide-gray-100">
-            <tr class="bg-gray-50">
-              <td class="px-6 py-4 font-semibold text-gray-700 w-1/3">Nama Alat</td>
-              <td class="px-6 py-4 text-gray-600">PEELER-Q (Quail Egg Peeler)</td>
-            </tr>
-            <tr>
-              <td class="px-6 py-4 font-semibold text-gray-700">Tipe</td>
-              <td class="px-6 py-4 text-gray-600">Semi-mekanis — sistem dua silinder berputar</td>
-            </tr>
-            <tr class="bg-gray-50">
-              <td class="px-6 py-4 font-semibold text-gray-700">Penggerak</td>
-              <td class="px-6 py-4 text-gray-600">Dinamo listrik 1 HP</td>
-            </tr>
-            <tr>
-              <td class="px-6 py-4 font-semibold text-gray-700">Material Silinder</td>
-              <td class="px-6 py-4 text-gray-600">Abrasive roller — permukaan kasar</td>
-            </tr>
-            <tr class="bg-gray-50">
-              <td class="px-6 py-4 font-semibold text-gray-700">Rangka</td>
-              <td class="px-6 py-4 text-gray-600">Frame machine (besi/hollow)</td>
-            </tr>
-            <tr>
-              <td class="px-6 py-4 font-semibold text-gray-700">Wadah Penampung</td>
-              <td class="px-6 py-4 text-gray-600">Di bawah silinder — untuk tampung kulit</td>
-            </tr>
-            <tr class="bg-gray-50">
-              <td class="px-6 py-4 font-semibold text-gray-700">Kapasitas</td>
-              <td class="px-6 py-4 text-gray-600">500–1.000 butir/hari</td>
-            </tr>
-            <tr>
-              <td class="px-6 py-4 font-semibold text-gray-700">Waktu Produksi</td>
-              <td class="px-6 py-4 text-gray-600">1–2 jam per 1.000 butir (sebelumnya 4–6 jam manual)</td>
-            </tr>
-            <tr class="bg-gray-50">
-              <td class="px-6 py-4 font-semibold text-gray-700">Dimensi</td>
-              <td class="px-6 py-4 text-gray-600">Sesuai desain — ergonomis untuk skala rumah tangga</td>
-            </tr>
-          </tbody>
-        </table>
+  <!-- Specs -->
+  <section class="section-pad">
+    <div class="container-x max-w-4xl">
+      <div class="text-center mb-10">
+        <p class="eyebrow mb-3">Spesifikasi</p>
+        <h2 class="text-3xl md:text-4xl">Spesifikasi Teknis</h2>
+      </div>
+      <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden divide-y divide-slate-100">
+        {specs.map((s, i) => (
+          <div class:list={["flex items-center gap-4 px-6 py-4 hover:bg-slate-50 transition-colors", i % 2 === 0 && "bg-slate-50/50"]}>
+            <div class="w-10 h-10 bg-brand-pale rounded-lg flex items-center justify-center shrink-0">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2"><path d={s.icon}/></svg>
+            </div>
+            <div class="flex-1 flex flex-col sm:flex-row sm:justify-between gap-1">
+              <span class="font-semibold text-ink text-sm">{s.label}</span>
+              <span class="text-mute text-sm sm:text-right">{s.value}</span>
+            </div>
+          </div>
+        ))}
       </div>
     </div>
   </section>
 
   <!-- Cara Kerja -->
-  <section class="py-20 bg-gray-50">
-    <div class="max-w-4xl mx-auto px-4">
-      <h2 class="text-2xl font-bold mb-8 text-center">Cara Kerja</h2>
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="bg-white rounded-xl p-6 text-center">
-          <div class="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
-            <span class="text-emerald-700 font-bold">1</span>
+  <section class="section-pad bg-paper">
+    <div class="container-x max-w-4xl">
+      <div class="text-center mb-10">
+        <p class="eyebrow mb-3">Cara Kerja</p>
+        <h2 class="text-3xl md:text-4xl">Tiga Langkah Sederhana</h2>
+      </div>
+      <ProcessFlow />
+      <div class="grid md:grid-cols-3 gap-6 mt-12">
+        {steps.map((step) => (
+          <div class="card text-center">
+            <div class="w-14 h-14 bg-brand text-white rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-black">{step.n}</div>
+            <h3 class="mb-2">{step.title}</h3>
+            <p class="text-sm text-mute leading-relaxed">{step.desc}</p>
           </div>
-          <h3 class="font-bold mb-2">Nyalakan Dinamo</h3>
-          <p class="text-sm text-gray-500">Dinamo listrik memutar silinder utama dengan kecepatan konstan.</p>
-        </div>
-        <div class="bg-white rounded-xl p-6 text-center">
-          <div class="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
-            <span class="text-emerald-700 font-bold">2</span>
-          </div>
-          <h3 class="font-bold mb-2">Masukkan Telur</h3>
-          <p class="text-sm text-gray-500">Telur puyuh rebus dimasukkan di antara dua silinder yang berputar.</p>
-        </div>
-        <div class="bg-white rounded-xl p-6 text-center">
-          <div class="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
-            <span class="text-emerald-700 font-bold">3</span>
-          </div>
-          <h3 class="font-bold mb-2">Kulit Terkelupas</h3>
-          <p class="text-sm text-gray-500">Gesekan terkontrol mengupas kulit. Kulit turun ke wadah, telur siap pakai.</p>
-        </div>
+        ))}
       </div>
     </div>
   </section>
 
-  <!-- Komponen Alat -->
-  <section class="py-20">
-    <div class="max-w-4xl mx-auto px-4">
-      <h2 class="text-2xl font-bold mb-8 text-center">Komponen Utama</h2>
-      <div class="grid md:grid-cols-2 gap-4">
-        {[
-          { nama: "Dinamo Listrik 1 HP", desk: "Motor penggerak utama yang memutar silinder" },
-          { nama: "Abrasive Roller (2)", desk: "Silinder berpermukaan kasar untuk mengupas kulit" },
-          { nama: "Nozzle", desk: "Sistem pengairan/pembersih saat proses pengupasan" },
-          { nama: "Frame Machine", desk: "Rangka penopang seluruh komponen alat" },
-          { nama: "Controller", desk: "Panel kontrol untuk mengatur operasi alat" },
-          { nama: "Brush / Abrasive Plate", desk: "Komponen tambahan untuk hasil kupasan optimal" },
-        ].map((c) => (
-          <div class="bg-white rounded-xl p-5 border border-gray-200">
-            <h3 class="font-bold text-emerald-700 mb-1">{c.nama}</h3>
-            <p class="text-sm text-gray-500">{c.desk}</p>
+  <!-- Komponen -->
+  <section class="section-pad">
+    <div class="container-x max-w-5xl">
+      <div class="text-center mb-10">
+        <p class="eyebrow mb-3">Komponen</p>
+        <h2 class="text-3xl md:text-4xl">Komponen Utama</h2>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+        {komponen.map((c) => (
+          <div class="card">
+            <div class="w-10 h-10 bg-brand-pale rounded-lg flex items-center justify-center mb-3">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2"><path d={c.icon}/></svg>
+            </div>
+            <h3 class="text-brand text-sm font-bold mb-1">{c.nama}</h3>
+            <p class="text-sm text-mute">{c.desk}</p>
           </div>
         ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="bg-brand-deep text-white py-16">
+    <div class="container-x text-center max-w-2xl">
+      <h2 class="text-2xl md:text-3xl mb-4 text-white">Tertarik Menggunakan PEELER-Q?</h2>
+      <p class="text-white/80 mb-8">Hubungi tim kami untuk informasi lebih lanjut atau kunjungan demo.</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href={waLink} target="_blank" rel="noopener" class="btn-accent">Chat WhatsApp</a>
+        <a href="/contact" class="btn-outline border-white/30 text-white hover:bg-white hover:text-brand">Kontak Lengkap</a>
       </div>
     </div>
   </section>
