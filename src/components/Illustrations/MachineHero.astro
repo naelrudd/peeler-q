@@ -1,0 +1,48 @@
+---
+// Isometric PEELER-Q machine illustration — two rollers, frame, motor
+---
+<svg viewBox="0 0 400 400" class="w-full max-w-md mx-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Shadow -->
+  <ellipse cx="200" cy="360" rx="140" ry="14" fill="#0f766e" opacity="0.12"/>
+  <!-- Frame base -->
+  <rect x="80" y="260" width="240" height="80" rx="8" fill="#0f172a"/>
+  <rect x="80" y="260" width="240" height="80" rx="8" fill="url(#frameGrad)"/>
+  <!-- Motor (right side) -->
+  <rect x="280" y="180" width="60" height="80" rx="6" fill="#475569"/>
+  <circle cx="310" cy="220" r="12" fill="#0d9488"/>
+  <circle cx="310" cy="220" r="6" fill="#14b8a6"/>
+  <!-- Rollers (two horizontal cylinders) -->
+  <rect x="100" y="200" width="160" height="24" rx="12" fill="#0d9488"/>
+  <rect x="100" y="232" width="160" height="24" rx="12" fill="#14b8a6"/>
+  <!-- Roller texture lines -->
+  <g stroke="#0f766e" stroke-width="1.5" opacity="0.4">
+    <line x1="110" y1="206" x2="110" y2="218"/>
+    <line x1="130" y1="206" x2="130" y2="218"/>
+    <line x1="150" y1="206" x2="150" y2="218"/>
+    <line x1="170" y1="206" x2="170" y2="218"/>
+    <line x1="190" y1="206" x2="190" y2="218"/>
+    <line x1="210" y1="206" x2="210" y2="218"/>
+    <line x1="230" y1="206" x2="230" y2="218"/>
+    <line x1="250" y1="206" x2="250" y2="218"/>
+  </g>
+  <!-- Egg (between rollers, being peeled) -->
+  <ellipse cx="180" cy="192" rx="14" ry="18" fill="#fef3c7"/>
+  <path d="M168 188 Q180 178 192 188" stroke="#f59e0b" stroke-width="1.5" fill="none"/>
+  <!-- Collection tray -->
+  <path d="M100 280 L300 280 L290 320 L110 320 Z" fill="#1e293b" opacity="0.3"/>
+  <!-- Top label badge -->
+  <rect x="150" y="80" width="100" height="28" rx="14" fill="#f59e0b"/>
+  <text x="200" y="99" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="700" fill="#0f172a">PEELER-Q</text>
+  <!-- Dots/arrows indicating motion -->
+  <g fill="#0d9488" opacity="0.5">
+    <circle cx="270" cy="212" r="2"/>
+    <circle cx="278" cy="212" r="2"/>
+    <circle cx="286" cy="212" r="2"/>
+  </g>
+  <defs>
+    <linearGradient id="frameGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e293b"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+</svg>
