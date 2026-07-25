@@ -1,5 +1,4 @@
 ---
-// Header — navigasi utama
 const currentPath = Astro.url.pathname;
 const nav = [
   { href: "/", label: "Beranda" },
@@ -8,24 +7,24 @@ const nav = [
   { href: "/team", label: "Tim" },
   { href: "/contact", label: "Kontak" },
 ];
+const waLink = "https://wa.me/6281313759811?text=Halo%20saya%20tertarik%20dengan%20PEELER-Q";
 ---
-
-<header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-gray-100">
-  <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
-    <a href="/" class="flex items-center gap-2 font-bold text-xl tracking-tight">
-      <span class="w-8 h-8 bg-emerald-600 rounded-lg flex items-center justify-center text-white text-sm">P</span>
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-100">
+  <nav class="container-x h-16 flex items-center justify-between">
+    <a href="/" class="flex items-center gap-2 font-bold text-lg tracking-tight text-ink">
+      <span class="w-9 h-9 bg-brand rounded-lg flex items-center justify-center text-white text-base font-black">P</span>
       PEELER-Q
     </a>
-    <ul class="flex gap-6">
+    <ul class="hidden md:flex items-center gap-6">
       {nav.map((item) => (
         <li>
           <a
             href={item.href}
-            class="text-sm font-medium transition-colors hover:text-emerald-600"
             class:list={[
+              "text-sm font-medium transition-colors hover:text-brand",
               currentPath === item.href || (item.href !== "/" && currentPath.startsWith(item.href))
-                ? "text-emerald-600"
-                : "text-gray-600",
+                ? "text-brand"
+                : "text-slate-600",
             ]}
           >
             {item.label}
@@ -33,5 +32,38 @@ const nav = [
         </li>
       ))}
     </ul>
+    <div class="flex items-center gap-3">
+      <a
+        href={waLink}
+        target="_blank"
+        rel="noopener"
+        class="hidden md:inline-flex items-center gap-2 bg-[#25D366] text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-[#1da851] transition-colors"
+      >
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.38 5.07L2 22l5.07-1.38C8.55 21.5 10.23 22 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm5.35 14.35c-.22.62-1.28 1.18-1.78 1.25-.45.07-1.03.1-1.66-.11-.38-.12-.87-.28-1.5-.55-2.63-1.13-4.34-3.77-4.47-3.95-.13-.18-1.07-1.42-1.07-2.71 0-1.29.68-1.92.92-2.18.24-.27.52-.34.69-.34.17 0 .35 0 .5.01.16.01.38-.06.59.45.22.52.74 1.8.8 1.93.06.13.1.28.02.45-.08.18-.12.28-.24.43-.12.15-.25.33-.36.45-.12.12-.24.25-.1.49.14.24.62 1.02 1.33 1.65.91.81 1.68 1.06 1.92 1.18.24.12.38.1.52-.06.14-.16.6-.7.76-.94.16-.24.32-.2.54-.12.22.08 1.4.66 1.64.78.24.12.4.18.46.28.06.1.06.58-.16 1.2z"/></svg>
+        WhatsApp
+      </a>
+      <button id="menu-btn" class="md:hidden p-2" aria-label="Menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
   </nav>
+  <div id="mobile-menu" class="hidden md:hidden border-t border-slate-100 bg-white">
+    <div class="container-x py-4 space-y-2">
+      {nav.map((item) => (
+        <a href={item.href} class="block py-2 text-slate-700 hover:text-brand font-medium">{item.label}</a>
+      ))}
+      <a href={waLink} target="_blank" rel="noopener" class="flex items-center gap-2 bg-[#25D366] text-white font-semibold px-4 py-2.5 rounded-lg mt-2">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.38 5.07L2 22l5.07-1.38C8.55 21.5 10.23 22 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+        Hubungi via WhatsApp
+      </a>
+    </div>
+  </div>
 </header>
+<script>
+  const btn = document.getElementById("menu-btn");
+  const menu = document.getElementById("mobile-menu");
+  btn?.addEventListener("click", () => {
+    menu?.classList.toggle("hidden");
+    btn.setAttribute("aria-expanded", menu?.classList.contains("hidden") ? "false" : "true");
+  });
+</script>
